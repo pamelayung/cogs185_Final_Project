@@ -1,0 +1,16 @@
+{
+  "run_name": "rnn_hid128_layers2_seqlen128_bs64_lr0.003_4b7f92e9",
+  "run_dir": "runs/char_rnn/rnn_hid128_layers2_seqlen128_bs64_lr0.003_4b7f92e9",
+  "rnn_type": "rnn",
+  "hidden_dim": 128,
+  "num_layers": 2,
+  "emb_dim": 128,
+  "seq_len": 128,
+  "batch_size": 64,
+  "lr": 0.003,
+  "dropout": 0.1,
+  "final_train_ppl": 4.272342916242127,
+  "final_val_ppl": 5.254047645191681,
+  "final_train_loss": 1.4521623690923056,
+  "final_val_loss": 1.658998759587606
+}

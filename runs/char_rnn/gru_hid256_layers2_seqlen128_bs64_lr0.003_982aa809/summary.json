@@ -1,0 +1,16 @@
+{
+  "run_name": "gru_hid256_layers2_seqlen128_bs64_lr0.003_982aa809",
+  "run_dir": "runs/char_rnn/gru_hid256_layers2_seqlen128_bs64_lr0.003_982aa809",
+  "rnn_type": "gru",
+  "hidden_dim": 256,
+  "num_layers": 2,
+  "emb_dim": 128,
+  "seq_len": 128,
+  "batch_size": 64,
+  "lr": 0.003,
+  "dropout": 0.1,
+  "final_train_ppl": 3.3999717191334926,
+  "final_val_ppl": 4.5989736621274835,
+  "final_train_loss": 1.2237671136856079,
+  "final_val_loss": 1.5258331616719565
+}

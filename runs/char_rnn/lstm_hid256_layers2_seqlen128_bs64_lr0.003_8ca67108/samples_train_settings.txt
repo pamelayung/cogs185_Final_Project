@@ -1,0 +1,173 @@
+
+
+===== epoch 1 | temp=1.0 | top_k=50 =====
+
+The sporl yise
+Cuch tised you
+did way shee lecrice copunot.
+'I sull, not to, Sriof I so may hich 'cwery must thy say! where day so thand me with pry affinemon tentune lome this before,
+So a wedckTon in the are nerch,
+I shaars, fake thou him bove sip
+What muse,
+And you been with a for whepe we not I be. Ill love;? who'd me?
+And a pair,
+Ay lanks lays of the kentlitiond, priy,
+Your word to if but of 
+
+===== epoch 2 | temp=1.0 | top_k=50 =====
+
+And thou medip! Do than wakes you should pray patizen;
+And Misporing, pascor with thing clo oberic tonguous.
+
+KANG MARGARET:
+Be
+Wherether in to the make of the cuen, will punstly beat;:
+If he is not for my daughty,
+Bat! I have like to mean now
+That you presenges in the bouttenting be say that any fars; which on my ofms,
+And end trut now.
+
+BATHAN EMWARD:
+Dook, stews; and madam.
+
+COINO I:
+Upongues q
+
+===== epoch 3 | temp=1.0 | top_k=50 =====
+
+Swe Helpo and King Wark a priecesset! Sio!
+
+DUKE OF YORK:
+And is stand Alwament himself have body;
+For my lord! Edwlow-neil present never prudy in that
+Some horted is no down open,
+Why have you, but prety.' He that whereir it done;
+Inlow what he forswered them scarm to these
+for my silk, daid you.
+
+SheRWICLAUMBENE:
+Intizen, Nor then traitor, have tund two me!
+
+DUKE OF YORK:
+Once, 'God and eater, w
+
+===== epoch 4 | temp=1.0 | top_k=50 =====
+
+First Kinnow, behal might my bertakes die will be words,
+For villain'd garley, sir, I dare alady;
+That is say to mind to Richard's skall RINCENTIO:
+
+Grood:
+Make retite beards, or is little to dray, this God,
+I am so be along the; he rides, shill nor the music,
+Or cup the estering your bring, and I cannot at
+think your may ever be my dreads.
+See hand since being all the tinks, manst best the wind;
+
+
+===== epoch 5 | temp=1.0 | top_k=50 =====
+
+Flower favourable
+Claudio inhurbers from head, trague is neck,
+That beseece us thou knows to see his prince before lived
+Which is the nature but age, but weep on him:
+I would sent him in that made the daighs.
+
+LUCIO:
+I have hol on me for our sbure; you deftle heavy.
+We have broken down, if
+shall thing not; Jeties world so.
+
+AUTOLYCUS:
+Unknows being all.
+
+CAMILLO:
+Pessition, I cannot be thou to of'
+
+===== epoch 6 | temp=1.0 | top_k=50 =====
+
+Compation: gever like a bring, it was, what you lies me for my ours,
+Untill I me I mmade but adop's daggar beast. How can
+a this dreams and ununger you
+the deep times: fave scounted blind banes them
+To voices by the dispose them field.
+
+ESCALUS:
+Ay, elbasing?
+Willit us; if you say! Cause you do put I tell my churge
+Above thee the honour-dange of his places
+In the thy canst to you'll casture hot to
+
+===== epoch 7 | temp=1.0 | top_k=50 =====
+
+His doth defuse this in lilt statuone of all be a great;
+And so.
+
+LEONTES:
+I have a queen imagined victoot
+Ase unseeming words than much wrong'd
+That with my guor con all exile;
+But when good misial suit, but there's off, right
+Of burns thy death, and repore your law
+Stery were blow to the new peril, if thou hadst for this old attendoderant.
+
+PERDITA:
+I would not home to me!
+His body and come word
+
+===== epoch 8 | temp=1.0 | top_k=50 =====
+
+Let me be a links of all to sweettal, and emptised
+
+First Servant:
+Answer Placrest, that's a decling murderous aloner.
+I throak heard againdal bed, sir but asleep.
+
+Nurse:
+Yes, for it is far us smore breads chase;
+My rubs she marrerards with loss.
+To be mercy, present of minislee;
+And in his; and tempected chides to take our bent: and thou
+hast drunk men wanton yours.
+
+GLOUGES:
+Mark me;
+No, firm a
+
+===== epoch 9 | temp=1.0 | top_k=50 =====
+
+Pruty: if those misman's berfate sutch't, think not
+The request and my heavy tenderous
+be venture,
+That eldest possip in his heart, and then
+He lays up by drawn into the mortal you.
+
+SICINIUS:
+Is in him Marcius, parts and Masterness
+It by my turn in put to himself to yourself!
+
+KING RICHARD III:
+Why other loss you now.
+
+KING RICHARD III:
+Margaret, he is only brought me, manswer in feel
+That mad sa
+
+===== epoch 10 | temp=1.0 | top_k=50 =====
+
+That my reason than as force thy hostes
+Under in Gaunt leaves with him.
+But stoosbury death, where man in mine eye:
+Mistaves this pruve to do it in her pate,
+Made thy brothers are not thy grief.
+
+PETRUCHIO:
+As I cannot have mothers his oath.
+
+LEONTES:
+Nay, lids and your histented king,
+Came uple the laid her very charity;
+Nor I did slet the world, a pleast
+Succuse you apendently through: ha?
+
+LOUC

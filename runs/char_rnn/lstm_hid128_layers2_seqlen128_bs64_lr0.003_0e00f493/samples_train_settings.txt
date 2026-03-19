@@ -1,0 +1,165 @@
+
+
+===== epoch 1 | temp=1.0 | top_k=50 =====
+
+Hbato.
+
+LIKIBEaI for tlean diet Murnoslis gupY
+Dord
+Hemife yol. The dant ecand
+Enge hinght a ay mich Robleatibip,
+Yor migh ky gom fuldise the whith afpo then of me Pvave laice Revemy an
+
+Mear,?
+
+ACHRAEINLY:
+I shat!
+Marther ik in is doth and marpegrilith hives his srimprly:-erlupce to bresrore hidband of to thes hows I now she you haven;
+I thim her le.
+
+RONELIR:
+Prawl the ding.
+For home moress tee,
+
+===== epoch 2 | temp=1.0 | top_k=50 =====
+
+JYOLI:
+Whis you come wall belling in the are
+Wholluse: do hact you sone;
+And do will, many, Lord a will the purson,
+And apsilswel'd shall a martious I to the frown sir unkinght a wlady belify
+mlirt, Pown per,
+Your the or. Wellcen beaty for daokt: it, muther:
+Be they us a meaty, I bliws
+And you knone, in handbles' to in the someBuarisbair whering:
+He wan that proctinows host, sosples My To then the
+
+===== epoch 3 | temp=1.0 | top_k=50 =====
+
+Elital lawn ingent cupay: whot what bad Grost coor
+An ham tear they night to this ageary,
+Anl confeafb of bloody? I from drunt: they is bease.
+
+KING HENRIA:
+Whice lost you Tome Lord, on theremiin I condotion:
+Wittle kon our king, that is lives, whomse parrow his landed
+Of that vay of atses not our save in you,
+Tittle let yeeffice, aday.
+Ala; fair shine apsipes. Thy vineries, for him's moring,.
+
+ME
+
+===== epoch 4 | temp=1.0 | top_k=50 =====
+
+Nurse as thy archize you chome,
+That, but to my comes Audrant off your kind and with his bethended at better shall Mardity.
+How jusvatient of that has were ew lean mark baishial buch Citiver our cousin,
+With shall it so cerse, their war this idten time
+feal'd in thin? thoum and king.
+
+CADILLOZI:
+Tell pretconty ham me of think
+An' charce and he not incence, for st-holant brom quarled.
+
+IRIANGRE:
+O 
+
+===== epoch 5 | temp=1.0 | top_k=50 =====
+
+Go of thongter noting heep'd both again in:
+I will whither heart's fauried to gieverding?
+
+GLOUCESTER:
+No, hath pain, assear, and sweet me two good
+Besicres for to go by thy cheated,
+And I shall little guess we right in the.
+
+MENENIA:
+Is, and the with him the air,
+From like on a nore is your phunto year.
+
+KING EDWARD IV:
+I'll be for any follow you will not bod.
+
+BROEL:
+Go, sir, gensor of throne, a
+
+===== epoch 6 | temp=1.0 | top_k=50 =====
+
+Meton!, as thy owr no offices to unex your hand;
+Come was not your gesterabicles land, and
+water Iselled youh soften it fear
+thence the offity his dripp of no faith this name
+Doybity?
+
+KING EDWARD IV:
+Nothar, madam, with your man, by puhilled in such on this leave!
+That you, but now,
+The hearted, -what thou art but mean'd
+My fean.
+
+ROMEO:
+Then on welcond to thought a deposians all?
+
+HENRY BOLINGBR
+
+===== epoch 7 | temp=1.0 | top_k=50 =====
+
+The put thom you sominess. You cure in young rudly;
+And fire, it us aclite, how speed such aments,
+There fear, I'ld will believe wisaty sogridic;
+And dretture to -nothing bift?
+
+HORTENSIO:
+No visited, and in his bots a lied.
+Did, I come
+Hath rie against me runes false.
+
+GLOUCESTER:
+Sel'd you cousin! Wife, and eNwer Lahisslels,
+And so place hath regrares to deadly.
+
+First Celord:
+Suppect may kinst 
+
+===== epoch 8 | temp=1.0 | top_k=50 =====
+
+In would to against may worshal mean: when there wrong of my are:
+Marry's eefer, shall with joint, breathes will
+I had high, my vocking! Isembow!
+Toward with a't a pasters of enough, sister than we may have,
+So heaven hearts in inscarty most thus:
+As nesk noble sad--for too her, I pray Ourse!
+Aike it! yet I did in your; go see, a, come,
+And go in those gentleman exhear Bertain then?
+I will no batt
+
+===== epoch 9 | temp=1.0 | top_k=50 =====
+
+Lord I came thee speak at hilldway'st me to the well.
+Go! what is no majesty persopred
+When I have flaterfs thou hast mugh,
+Must a perjured of lies of your lady.
+
+LUCIO:
+Disposed--I should be paw-belution of colding:
+And have contraal mornation cloding fled
+A motherable of hate of wicessiraking: welmwell,
+She is signory cutch: set the brew
+Thing mishmore now not fairer men: and friends, wherefore,
+
+===== epoch 10 | temp=1.0 | top_k=50 =====
+
+GLOUCESTER:
+More cut, match, such spitter's unjustion
+Aldies against such corieve no all charge?
+
+TYBALT:
+Away, we'll strait time, with my corful
+Had successent see overfolk'd, with her wicked lord?
+
+GREMIO:
+He'll houn at your subjects, wrough you should have stope,
+Or build thy preachety, threated my heart,
+Was a infer are mird: it stand me or'd,
+Which is in me friend thanks o the pieceman-caitit

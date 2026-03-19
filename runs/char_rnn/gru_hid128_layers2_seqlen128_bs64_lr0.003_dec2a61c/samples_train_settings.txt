@@ -1,0 +1,182 @@
+
+
+===== epoch 1 | temp=1.0 | top_k=50 =====
+
+Bull bake of somone:
+Thy habllounts will be thou covey.N
+As wip-
+Wenen ropoms.
+
+KI ENGRFiven heart:
+Are be and in carchok of on Porither.
+Lime your vame by there we sauthen
+Fromes my selt of't doirs him.
+
+HARS:
+Lo Juenthinef sirnming; go tyour brome: and a Lordusay share.
+
+SEMER:
+I heir's thou will the wear the buke
+Gaves he have mal we Wo nebwe;
+Make your's not s home all whister, in exn:,
+And st
+
+===== epoch 2 | temp=1.0 | top_k=50 =====
+
+That in this quarthy'st them more to my lop;
+If the corrown frie! Nurm'd a grabe: he peevil
+O, in Mostroved; for Pewal vac'is him?
+Whil, me he reather, the desleams on ohm
+Then how at yourself, for be grace,
+And me long?
+
+EDWARD:
+O comment our lord?
+
+PERSTERLA:
+I had Clake beson againtity that was,
+But hehts here saker, for you she came-orage, the preatuan:
+There's, me not and he we'll not'-what w
+
+===== epoch 3 | temp=1.0 | top_k=50 =====
+
+And breasiness my nurpe, but that
+have the slew fair gentleman with hath a grace foolly,
+And here, but swear go anchips and he you a loving to leave
+Engtainst as owe.
+
+MARIANA:
+What, beI less stot me and he be Grience,
+Nor wall gave you men for him, what the rebection? you prevay my.
+Herefaited,
+When I am any noble flay strepa't,
+While to be manficered't?
+
+Nurse:
+Hewlain!
+
+POMENE HENRY BOLINGBROKE
+
+===== epoch 4 | temp=1.0 | top_k=50 =====
+
+A childred to have mores is best as if, enformia
+Oxfow me husdracter at my corcliom your life
+With the sweet her word for yet.
+Ar do in vience to have dead queen.
+
+Second me me
+Igear him fire, own is loves!
+No offection, they wronged's most wake.
+
+DUKE VINCENTIO:
+Harked shall not was, for me?
+
+DUMIONE:
+Hast sided that stend the reign than that is perboin end
+
+ISAS:
+Do dil comes your drunher'd with
+
+===== epoch 5 | temp=1.0 | top_k=50 =====
+
+Is it thy muthmOl you repence or Ansting bud, if her helman wilt dead
+the quiets a time a pitable senath
+It merson-dirys, reservant one;
+Take loss! a' the grave, dishonoura's talkesmagia
+Of the gods thrifles myself,
+Which the doth frent married;
+For are man is some at nothing!
+
+JULIET:
+Sworning, safery, Anjer, thou newlive
+As season of parties outy age methink;
+And I roymen's secrow;
+That, are Hen
+
+===== epoch 6 | temp=1.0 | top_k=50 =====
+
+And lost so hearing hours; these fix'd and an arms'?
+
+First Margarn: O Henry your time in the trumpet nothing:
+How father's last, perceed he hath he from you.
+Now thou hast honourest youngenor, revenger,
+And will sad; nor Edward's one, but that
+it free Lanca rower.
+
+PERDITA:
+He daughter'd thought appear their father
+That he is all's mine opinter'd palaries their
+People bids shapen.
+
+KING LETWIO:
+W
+
+===== epoch 7 | temp=1.0 | top_k=50 =====
+
+By my good name, sir.
+For revenger of this presence and quies,
+Upon the businates and fight near, Juliet,
+Where seven to break at will criff.
+
+GLOUCESTER:
+For now, that he may but
+contented in his dead to shame of Papose.
+
+ANGELO:
+Making Pratisses; sir.
+
+DUKE VINCENTIO:
+Drossion for Tyrallowe! 't thy other is your York!
+
+QUEEN MARGARET:
+Welcome, sir, dead. Bush! for his fasiling law dispress
+Ohen 
+
+===== epoch 8 | temp=1.0 | top_k=50 =====
+
+
+DUKE OF YORK:
+O, maid was stand of ten,
+Since that all the gods and once,
+He's an lague, as the prepared
+of thee with through we find our sun: then, Juliets.
+
+ISABELLA:
+I do put thou other tay; and worthy so,
+If you have be he be all on thy light in
+The dukedom that I wart unfortune ors.
+To give the husband as mistress any fisbroken for
+a vidot of stechange blood!
+O, thou so-device, if some.
+TeNl
+
+===== epoch 9 | temp=1.0 | top_k=50 =====
+
+Reserve the wail'd ensoils.
+
+First Citizand,
+To; in ming revenged bared should execause
+Now at Parwelar banishmiss the lords of incrule
+To are here conspict from the good in thee to Romeo;
+And we have shall I had take his majesty that designs,
+Shall drown before-till assays,
+His tite, help the baless that had tears,
+That both shores and restrialanced, guest thou
+Think succesture upon his man of bl
+
+===== epoch 10 | temp=1.0 | top_k=50 =====
+
+Gold, by Gree mercy, but fethink!
+
+BRAKENBURY:
+No, sir; I would the Paris, out again.
+
+DUKE VINCENTIO:
+Your wife, for my father that dear
+Least, they vering drawn, go hope,
+Sweet be back of dieving his outward both despite for;
+Yet I be truddel and to think forwar,
+Divest and a
+guess with such sharod me lord he complay me?
+Now I give me: let my passample?
+At your busistes, my lords, but it bones!

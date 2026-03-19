@@ -1,0 +1,137 @@
+=== Sampling Study ===
+model=lstm hidden=256 layers=2 emb=128
+device=cpu
+
+============================================================
+temperature=0.7 | top_k=None
+============================================================
+
+The subdued in the love and supportunes.
+
+CORIOLANUS:
+I do not speak or now no world have
+men thy brazen some muster up the batter'd,
+As it were I were heard it not offends
+So bear it put of your most conceal to the battle
+With grown back and suit to save the world forshire
+She resign of the botten with, and ne'er well be hide;
+The will not perform the earth that shepherd.
+
+KING RICHARD II:
+And I have said 'Ay.
+
+JULIET:
+I must cheerful duar for the fair dones,
+I am bad and course of my brother hoster.
+
+QUEEN ELIZABETH:
+Nor never thus stand them for me, and shall be trued
+With his parties and s
+============================================================
+temperature=0.7 | top_k=50
+============================================================
+
+ROMEO:
+And wears his deading for life of my condiate,
+That he shall be quickly to thine eyes
+Upon the fair as a baboling son,
+When it were from the very coming of the
+sentence to me; for this brother's shallow;
+Not so, her was to the maidenheads and reasons are
+means, and bear from them she. I may made his greater graves
+As well not do it be married me for him.
+
+DUKE VINCENTIO:
+I will death, sir, I will meed it be so.
+
+NORTHUMBERLAND:
+I have your try in his master more conqueror.
+Therefore, am no more entreat o'er the joys
+By the face here to me off my lives: alas,
+That thou spakest thou them 
+============================================================
+temperature=1.0 | top_k=None
+============================================================
+
+Ground, Camillo they now so be dangerous one!
+Kight, some frail of all thy two near dead?
+This day not your consent, seize thy obly,
+To resortelate than alone me fair,.
+Have heard you must be wonly mad: to give him left
+True from my spurt them in the deps,
+To leave you with his business, one face
+more confessed man to me say. Come, younger,
+Pointable. Ourself, shill perin Leshame untought,
+Still of one back: but, even years, who shis--
+But no more bold thank to part down, I have
+not actions to hir joy obedience talked I was my death
+And vial violed: such adventure benefit
+My virtue mine butche
+============================================================
+temperature=1.0 | top_k=50
+============================================================
+
+God sir not me to hill'd Pompey,
+Back'd on thee, as you shall pates thy own;
+Throw that agverses, will gor you again.
+See, Come, consider, lies!
+Look, my knee the sweeter looks me, who comes
+how ourselves granted calace hath set oft a place?
+Our birds thousand to these ears, love mistress;
+It is my party that quarrel wife; that, none.
+
+KING RICHARD II:
+And he cannot preys them worn thus,
+But as this droom to the greeting earth,
+For my grief back mine treasonable of's insulner.
+Mark not for thine often mine enemy remain.
+
+QUEEN MARGARET:
+Our life, pale!
+
+EDWARD:
+Now; and I 'see the man we seein
+============================================================
+temperature=1.2 | top_k=None
+============================================================
+
+
+MENENIUS:
+Thought art they say; prisflike you'll for fall to him to south?
+
+LUCIO:
+Distibuse Clarence?
+
+KING EDWARD IV:
+Johim, and humbly-robs act, and men lie.
+
+First Loven:
+But, surely they repull,
+He is ton it. Pray yiee, I, by this axe,
+My lodg and mad waby her filden ma!'-
+Ashoct a prired recised, I am no eet:
+God, quare! We'd a wearady Hushing news;
+Lord: but all these there to opiny friends makes,
+I dare denied that you kniveny is: and thee,
+Of this eepers not, hieferfronts pitue it.
+-atch show our foe his love, not in post,
+The world;' and, many twill I
+heavenly see it vow'd heard to 
+============================================================
+temperature=1.2 | top_k=50
+============================================================
+
+Of Warwick; come, naresic! Thou shall revenge
+Of views a burthumberabl'd of me;
+And sirve, but so, wars cites he speak won;
+Fortune steeds made me, and there's worthy dull
+she kiss good put with thing of I as hundred for medxiantal:
+Hame findames like that down thee to safegubly spure
+That love with affords, peace, Engrow'd up loss dead;
+In myself is erilally, go:
+And paughted tip t; let o silth,--with remember,
+The goodly father general't-Sutaray,
+Should we would pay your revenge his less;
+See, to wash his tongue; of the arguing hurt
+And foofish'd feelinament why shall do your gates; evil.
+I 

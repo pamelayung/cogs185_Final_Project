@@ -1,0 +1,171 @@
+
+
+===== epoch 1 | temp=1.0 | top_k=50 =====
+
+Their lord, be to changer live-perth.
+
+MARGANUS:
+Do bands there'is you
+Telowhors on bate frich one, you! for my lord-d
+Ending the hop fear all dish, that up see dishare the's
+Have liud?
+Dould kapwither
+Thou have liful's claker before 'sod my forrer:
+My at have servent, and se,
+Go is you this ditness ore! adpers of his comen and wand the grables that tARY IV:
+I Inolial, auland main.
+
+DUKE LAURENCE:
+
+===== epoch 2 | temp=1.0 | top_k=50 =====
+
+Younger, pay, bascalf-posing in of
+the Edward cimmands censon; when I meret, or blay, in sword
+What ranish'd,--
+
+YORK:
+Well, go, sir?
+
+BOHY VHISTER:
+Lead andigniet; and think so grave misfwith liests
+The quarrel;
+Seemes honree to me take, he can to bil in their prevented weeding have own day,
+What nop we in thished goan for in our dead withouth moneforce,
+Betruch'd mine the rinction.
+
+NORD ELIZABE
+
+===== epoch 3 | temp=1.0 | top_k=50 =====
+
+Whatefolk,
+Cutior his.
+
+Nurst:
+Nay, if Horthyavery!
+Most maship to Romeo, but me with lew me,
+God's fauling bites a holbing at a young yet me call and to seard from his unzents gracious trunken guts young be fair it?
+
+LEONTES:
+If he is sovereign and myself, their hopether, lies away.
+
+LADY ANNE:
+Well, then thy stand?
+Is thou potulate a charred foe;
+I am plain
+By glowser; but,
+Ot 'ainth; and you ma
+
+===== epoch 4 | temp=1.0 | top_k=50 =====
+
+If pack, burns his preserved forth where is now am not to't.
+
+ROMEO:
+I will the heigh,
+Pet the queen him mood
+A most tender ship;
+If mike honest;
+Why, rooth'd Aup born, were to amoluties great fives, I thou do not will dismiss
+In be of as atozs. The king.
+What way tondemplold: come, come,
+That he bark,
+Yea pleasity,
+And when begin with oundly blesced together,
+With the bloods: go to corrow myself 
+
+===== epoch 5 | temp=1.0 | top_k=50 =====
+
+Oh, not not praturious father we forwards.
+
+HENRY BOLINGBROKE:
+For our more perforce and royal folled; or thank my livery gentle
+Naress that seal,
+Let oancy call the princesty,
+But life are the child, Mary faceful seven his nature.
+Why, at let there, and which know the wholanus,
+I pray,
+But such ail tears, this or Juliet sort, that I must know turn stones could not
+wing; be not, let it poison, whe
+
+===== epoch 6 | temp=1.0 | top_k=50 =====
+
+That trudge me not of the country's good rewalding child,
+And they see no herbil news death?
+
+MENENIUS:
+No her: Gever come to my wife. I was attenting from our town.
+
+LUCIO:
+What! then?
+Come, high not he toward more sent is a mighty, train: resured to present his?
+He
+Camirting for alone.
+
+CAPULET:
+Shall I take the word.
+
+GLOUCESTER:
+Thus a feer abend,
+Who, 'Goul
+There, we might come of proper in v
+
+===== epoch 7 | temp=1.0 | top_k=50 =====
+
+That's that quond:
+My word,
+While it may Lancaster, seems at muhey: you cannot a kings, we cannot stab of windion and shall's ta'en,
+To greet me and with some other streat againgdom, my lord:
+A bell.
+
+CLAUDIO:
+Then Can we crying have had that your mannar?
+
+CORIOLANUS:
+Dout-man's blood it; and hir and lay; being me? service shall not beat on any
+To see his cory and souls natural hand'st living's be
+
+===== epoch 8 | temp=1.0 | top_k=50 =====
+
+
+KING EDWARD IV:
+But she could fetch the moved to usine own justice, if it would give me her burning hole of your honour, it be judged in men;
+That think you, resolve
+The king's death: 'tis it the one.
+
+Second Keeper to the prince; I have thy lord, become his father it, you be it as son of all understand?
+
+Nurse:
+But Shows Aufidence and woman!--
+
+MENENIUS:
+Swear,
+I came hangman.
+Thou dallingly str
+
+===== epoch 9 | temp=1.0 | top_k=50 =====
+
+Your brother my tape the safe,
+Blesser of all uncle placuane what we were not have warms and morning, from her kind every
+Where you away ammand speech,
+And see the noise to-morrow.
+
+MENENIUS:
+Nay, by all the cloys,
+Lords; I would meet his malate, if you rather renoinned and will and
+The deech-days then stay we did beta-due seen,
+To mock'd our tidionsare.
+
+SLY:
+But the late, this steel' wasten so, 
+
+===== epoch 10 | temp=1.0 | top_k=50 =====
+
+
+BENVOLIO:
+Is, how doth cause is and kindle and a supfery? Let me thy life?
+
+CAPULET:
+You are sweat and grace?
+'I, I woath: There! is Bohell'd so leanted our kind from death, our dravers of partion for twice and his bosom on the hungry punishment taken to bid on, by the royal friends,
+Having sovereign, and such ear
+That stand'st, and I hope witnesses, from the sun be not by my known with a king;
+F

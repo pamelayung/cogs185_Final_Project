@@ -1,0 +1,16 @@
+{
+  "run_name": "lstm_hid512_layers2_seqlen128_bs64_lr0.003_e24380da",
+  "run_dir": "runs/char_rnn/lstm_hid512_layers2_seqlen128_bs64_lr0.003_e24380da",
+  "rnn_type": "lstm",
+  "hidden_dim": 512,
+  "num_layers": 2,
+  "emb_dim": 128,
+  "seq_len": 128,
+  "batch_size": 64,
+  "lr": 0.003,
+  "dropout": 0.1,
+  "final_train_ppl": 2.938858136761416,
+  "final_val_ppl": 4.698862682731429,
+  "final_train_loss": 1.0780211170514424,
+  "final_val_loss": 1.5473204970359802
+}

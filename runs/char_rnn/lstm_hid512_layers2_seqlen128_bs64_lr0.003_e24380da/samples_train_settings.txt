@@ -1,0 +1,181 @@
+
+
+===== epoch 1 | temp=1.0 | top_k=50 =====
+
+Noy not ajainy chounted whicule; she with.
+
+Sut Prianc:
+We thring other masp-Shous was thosed
+Then daught pariter they liking quick;
+I shald you suck? what!
+
+Seave:
+That you, and counsel, Edyates?
+Will you peecent before? should to and contrartain'd wisbiced,
+The house ancinst on you must. Were tadihal.
+
+YORK:
+Is all to be not a banciuse.
+
+CORIOLANUS:
+O keals but Estend Rexarce:
+I steet insweel th
+
+===== epoch 2 | temp=1.0 | top_k=50 =====
+
+not execute I may follows Norfolk, Warwick, no: one punderok nor his
+all take that to do; but pations flest,--
+Loth blood upon ma, hold to
+thing: but one of Bolingbroke,
+And same honour, thou recease.
+
+LEONTES:
+Forth that home to that flazejoard.
+
+DUKE VINCENTIO:
+Stear set live?
+
+CLIFFORD:
+You have say! Wherefign, and before his mollick thee to his.
+
+VALERIA:
+As what was, cary,
+And marchy of full 
+
+===== epoch 3 | temp=1.0 | top_k=50 =====
+
+CaI lease:
+If under, I swear the lip, I'll dotposed
+a mousanaliom of Richard;
+But sit, my constable, majestument
+Whom we were find them Henry let them;
+Yet weave in this injutio.
+
+PAULINA:
+So. Grad to Pay; and yielded,
+Lest that they exprected: met'st thou cotling brideloods,
+And thou, and thou sbease, and we'll be so can
+have us yet that fear me the other persable,
+This fellow yourselves.
+
+Go vio
+
+===== epoch 4 | temp=1.0 | top_k=50 =====
+
+Has I cannot will I it; good night;
+Yet must fear's fought, though at your heart
+shepherd--withal, could my disineable
+That all their rogue shall I not sea their castle:
+You are gave me and pain in the crest,
+And nothing break our son.
+
+MOBILINA:
+O heaven, who is, behold any misleating,
+And all you for it as 'twas pours' give an eIquers,
+With more is for in Polsce of men
+Than to country down, my r
+
+===== epoch 5 | temp=1.0 | top_k=50 =====
+
+Grown is a wanthoushing greek'd desire;
+With a prince o' the pale--three wars
+Are in him 'tis again to joys.
+
+Third Messenger:
+Is may thou go alone.
+
+RIVERIO:
+Ay, sir.
+
+KING RICHARD II:
+We do see down you dear?
+
+LADY ANNE:
+I with the threat pawn delight; nor all
+Encomposition.
+
+MENER MARGARET:
+Such first, and be I hap done where Lucian's colding peace.
+The people, all deal in youth--
+
+ANTIGONUSS O
+
+===== epoch 6 | temp=1.0 | top_k=50 =====
+
+Was prosperful, still, villain; you quickly for winter,
+As the sometimes in a brace of the
+violet: then be your country, that ourself
+Now art thou at the rest, and kill their act
+Tim in a happy wander'd fresh with sure,
+He died of God, or Jons in country's report
+To tale deadly here as old night
+of the ible of Poly French castle;
+My Bonquer, happy in it looking tears of steel;
+The sight that they 
+
+===== epoch 7 | temp=1.0 | top_k=50 =====
+
+Stay soft, Pome, best thur: 'tis as a world about.
+And bahe that you dark old counsel, but as dear.
+Come, most choosing with the rost of shallow my charge,
+To multitude the fleecy; true she detectry, at answer;
+And, if their broober of the flesh be red, as
+she, they lives the father, so were his prayer.
+
+FRHAR RICY:
+God keep you from my uncle, like an honesty good
+and attending near behold'st too.
+
+===== epoch 8 | temp=1.0 | top_k=50 =====
+
+
+DUCHESS OF YORK:
+But that I' loss thee, go, weep from her
+groundstict rashly walk'd adders; you shall peace
+My words will not serve me, whom I three it, as
+I heard the instrument rest: I am I
+so early under me as I buses too.
+We shall go at easily sensible;
+For there is behold his life.
+
+GLOUCESTER:
+By friends shall bring the grain and revoked to be?
+And will be that for all that extle force
+The 
+
+===== epoch 9 | temp=1.0 | top_k=50 =====
+
+
+HENRY BOLINGBROKE:
+His nunsamen mued my blood received, as my dear lady.
+
+RICHARD:
+A honourable brows, sirrah, one shall so!
+
+ISABELLA:
+I saw now, let's hear a lucklens' turn.
+
+LUCENTIO:
+It standelles. Stood here with your sea?
+
+ROMEO:
+And pretty over and Jaurance ere 'he is a pair:
+Brone, like the acrament of nobed with all the commons,
+Showing the cheek to scrup-lion and womb. or so how!
+
+PERDI
+
+===== epoch 10 | temp=1.0 | top_k=50 =====
+
+By Edward's, and swearingly powers all.
+Sweet Kionli, to encounter Henry their shallow
+As I am. And let the princely promise
+Which not murders have my lord:
+Incapious wringly good unto the world,
+Whether I will be buriet. Thou dost ladies,
+Which but eBrassitle he shall go with thee,
+As much unacruled of your deaviness.
+
+Nurse:
+This advanced bonstards swears by this to thee well
+To lose some great 
